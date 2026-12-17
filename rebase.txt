@@ -1,1 +1,2 @@
 Изменение из ветки main после создания rebase-branch
+Изменение из ветки rebase-branch
